@@ -1,0 +1,39 @@
+/* ------------------------------
+   Navigation — Vertical Button Menu
+------------------------------ */
+
+.vertical-buttons {
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    font-weight: 600;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* spacing between buttons */
+}
+
+/* Individual Nav Button */
+.vertical-buttons li a {
+    display: block;
+    padding: 12px 18px;
+    background-color: #fff;
+    color: #333;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    border: 2px solid #e5b2cd;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.06);
+    transition: all 0.25s ease;
+}
+
+/* Hover Effect */
+.vertical-buttons li a:hover {
+    background-color: #e080b6;
+    border-color: #e080b6;
+    color: white;
+    transform: translateX(5px);
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,113 @@
+/* ------------------------------
+   Fonts
+------------------------------ */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@300;400;500;700&display=swap');
+
+body {
+    background-color: #f7dce8; /* softer pastel pink */
+    color: #1a1a1a;
+    font-family: 'Roboto', sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* ------------------------------
+   Container
+------------------------------ */
+.container {
+    max-width: 70vw;
+    margin: auto;
+    padding: 2rem;
+}
+
+/* ------------------------------
+   Title
+------------------------------ */
+.title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+    margin-bottom: 1.5rem;
+    color: #111;
+}
+
+/* ------------------------------
+   Vertical Button Menu
+------------------------------ */
+.vertical-buttons {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+}
+
+.vertical-buttons li {
+    margin-bottom: 10px;
+}
+
+.vertical-buttons a {
+    display: block;
+    background: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #333;
+    border: 2px solid #e3b0c9;
+    transition: all 0.25s ease;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.05);
+}
+
+.vertical-buttons a:hover {
+    background-color: #e080b6;
+    color: white;
+    border-color: #e080b6;
+    transform: translateX(5px);
+}
+
+/* ------------------------------
+   Page Text Styling
+------------------------------ */
+page h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    margin-top: 1rem;
+}
+
+page h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.4rem;
+    margin-top: 0.5rem;
+    color: #444;
+}
+
+page p {
+    line-height: 1.6;
+    margin-top: 1rem;
+}
+
+/* ------------------------------
+   Two-column layout
+------------------------------ */
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.column {
+    background: #ffffffc7; 
+    padding: 1.2rem 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.07);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .two-columns {
+        grid-template-columns: 1fr;
+    }
+}
