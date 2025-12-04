@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!DOCTYPE html> 
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -9,31 +9,102 @@
   <link rel="stylesheet" href="assets/flexboxes.css">
   <link rel="stylesheet" href="assets/nav.css">
   <link rel="stylesheet" href="assets/typography.css">
+
+  <style>
+
+    /* FOTO-RIJ */
+    .image-row {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin: 2rem 0;
+    }
+
+    /* KAARTEN ALLEMAAL ZELFDE GROOTTE */
+    .image-card {
+        width: 320px;
+        height: 500px;
+        border: 2px solid #e3b0c9;
+        border-radius: 12px;
+        background-color: #fff0f5;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    /* FOTO’S BLIJVEN MOOI (NIET UITGEREKT) */
+    .image-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+        border-radius: 8px;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+        .image-card {
+            width: 90%;
+            height: auto;
+        }
+        .image-card img {
+            height: auto;
+        }
+    }
+
+  </style>
 </head>
+
 <body>
     <div class="container">
+
         <div class="title">
             Marie Engels
         </div>
+
         <div>
             <ul class="vertical-buttons">
-            <li><a href="index.html">lesweek 1</a></li>
-            <li><a href="lesweek 2.html">lesweek 2</a></li>
-            <li><a href="lesweek 3.html">lesweek 3</a></li>
-            <li><a href="lesweek 4.html">lesweek 4</a></li>
-            <li><a href="lesweek 5.html">lesweek 5</a></li>
-            <li><a href="lesweek 6.html">lesweek 6</a></li>
-            <li><a href="lesweek 7.html">lesweek 7</a></li>
-            <li><a href="lesweek 8.html">lesweek 8</a></li>
-            <li><a href="lesweek 9.html">lesweek 9</a></li>
+                <li><a href="index.html">lesweek 1</a></li>
+                <li><a href="lesweek 2.html">lesweek 2</a></li>
+                <li><a href="lesweek 3.html">lesweek 3</a></li>
+                <li><a href="lesweek 4.html">lesweek 4</a></li>
+                <li><a href="lesweek 5.html">lesweek 5</a></li>
+                <li><a href="lesweek 6.html">lesweek 6</a></li>
+                <li><a href="lesweek 7.html">lesweek 7</a></li>
+                <li><a href="lesweek 8.html">lesweek 8</a></li>
+                <li><a href="lesweek 9.html">lesweek 9</a></li>
             </ul>
         </div>
+
         <page>
             <h1>lesweek 6</h1>
             <h2>VAKANTIE</h2>
+
             <p>
                 In week 6 stond ons proces gepland om verder te worden uitgewerkt, maar deze week viel samen met de vakantieperiode. Hoewel er deze week geen actieve voortgang is geboekt, bood dit een moment om ideeën te laten rijpen en het overzicht van het project te evalueren. Vanaf de volgende week wordt het proces weer volledig opgepakt.
-            <!-- Flex container with 2 columns -->
+            </p>
+
+            <!-- FOTO'S LESWEEK 6 -->
+            <div class="image-row">
+
+                <div class="image-card">
+                    <img src="images/lesweek 6/perronscherm.png" alt="Perronscherm">
+                </div>
+
+                <div class="image-card">
+                    <img src="images/lesweek 6/wagonscherm.png" alt="Wagonscherm">
+                </div>
+
+                <div class="image-card">
+                    <img src="images/lesweek 6/overzichtscherm.png" alt="Overzichtscherm">
+                </div>
+
+            </div>
+
             <div class="two-columns">
                 <div class="column">
                     <p>
@@ -46,6 +117,7 @@
                     </p>
                 </div>
             </div>
+
         </page>
     </div>
 </body>
